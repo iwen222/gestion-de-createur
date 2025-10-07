@@ -1,0 +1,1281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1462</width>
+    <height>745</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QGroupBox" name="groupBox">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>30</y>
+      <width>201</width>
+      <height>651</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QGroupBox {
+    border: 2px solid #9B59B6;
+    border-radius: 15px;
+    margin-top: 20px;
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: white;
+    font-weight: bold;
+    padding: 15px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top centre; 
+    padding: 10px 20px; 
+    border-radius: 15px; 
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: black; 
+    font-size: 20px; 
+    font-weight: bold;
+
+}QGroupBox {
+    border: 2px solid #9B59B6;
+    border-radius: 15px;
+    margin-top: 20px;
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: white;
+    font-weight: bold;
+    padding: 15px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top centre; 
+    padding: 10px 20px; 
+    border-radius: 15px; 
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: black; 
+    font-size: 20px; 
+    font-weight: bold;
+
+}QGroupBox {
+    border: 2px solid #9B59B6;
+    border-radius: 15px;
+    margin-top: 20px;
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: white;
+    font-weight: bold;
+    padding: 15px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top centre; 
+    padding: 10px 20px; 
+    border-radius: 15px; 
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: black; 
+    font-size: 20px; 
+    font-weight: bold;
+
+}</string>
+    </property>
+    <property name="title">
+     <string>Neocreate</string>
+    </property>
+    <widget class="QToolButton" name="toolButton">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>230</y>
+       <width>191</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QToolButton { border: none; border-radius: 20px; color: white; padding: 1px; background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #9B59B6, stop:1 #BDC3C7); } QToolButton:hover { background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #BDC3C7, stop:1 #F8C8DC);}</string>
+     </property>
+     <property name="text">
+      <string>Staff Technique</string>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="toolButton_2">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>470</y>
+       <width>181</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QToolButton { border: none; border-radius: 20px; color: white; padding: 1px; background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #9B59B6, stop:1 #BDC3C7); } QToolButton:hover { background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #BDC3C7, stop:1 #F8C8DC);}</string>
+     </property>
+     <property name="text">
+      <string>Sponsor</string>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="toolButton_3">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>420</y>
+       <width>191</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QToolButton { border: none; border-radius: 20px; color: white; padding: 1px; background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #9B59B6, stop:1 #BDC3C7); } QToolButton:hover { background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #BDC3C7, stop:1 #F8C8DC);}</string>
+     </property>
+     <property name="text">
+      <string>Projet</string>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="toolButton_4">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>350</y>
+       <width>201</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QToolButton { border: none; border-radius: 20px; color: white; padding: 1px; background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #9B59B6, stop:1 #BDC3C7); } QToolButton:hover { background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #BDC3C7, stop:1 #F8C8DC);}</string>
+     </property>
+     <property name="text">
+      <string>Materiel</string>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="toolButton_5">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>290</y>
+       <width>191</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QToolButton { border: none; border-radius: 20px; color: white; padding: 1px; background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #9B59B6, stop:1 #BDC3C7); } QToolButton:hover { background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #BDC3C7, stop:1 #F8C8DC);}</string>
+     </property>
+     <property name="text">
+      <string>Client</string>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="toolButton_6">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>530</y>
+       <width>171</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QToolButton { border: none; border-radius: 20px; color: white; padding: 1px; background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #9B59B6, stop:1 #BDC3C7); } QToolButton:hover { background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #BDC3C7, stop:1 #F8C8DC);}</string>
+     </property>
+     <property name="text">
+      <string>Createur</string>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="toolButton_16">
+     <property name="geometry">
+      <rect>
+       <x>70</x>
+       <y>600</y>
+       <width>51</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QToolButton {
+    border: none;
+    border-radius: 20px;
+    color: white;
+    padding: 5px;
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #F8C8DC,
+                                stop:1 #BDC3C7);
+    font-weight: bold;
+}
+
+QToolButton:hover {
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #BDC3C7,
+                                stop:1 #F8C8DC);
+    color: black;
+}
+hwka l code</string>
+     </property>
+     <property name="text">
+      <string>...</string>
+     </property>
+     <property name="icon">
+      <iconset theme="QIcon::ThemeIcon::SystemShutdown"/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_2">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>50</y>
+       <width>171</width>
+       <height>171</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap>../../../Downloads/WhatsApp_Image_2025-09-26_at_11.25.35-removebg-preview.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QTabWidget" name="tabWidget">
+    <property name="geometry">
+     <rect>
+      <x>200</x>
+      <y>20</y>
+      <width>1231</width>
+      <height>671</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QMainWindow, QWidget {
+    background-color: #BDC3C7;
+}
+
+QTabWidget::pane {
+    border: 2px solid #BDC3C7;
+    border-radius: 15px;
+    background-color: #BDC3C7;
+}
+
+
+QTabBar::tab {
+    background: transparent;
+    color: black;
+    padding: 8px 20px;
+    margin: 4px;
+    border: 1px solid #999;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+
+QTabBar::tab:selected {
+    background: #95A5A6;        
+    color: white;
+}
+
+
+QTabBar::tab:hover {
+    background: #A7B1B1;         
+    color: white;
+}
+
+
+QTabWidget &gt; QWidget {
+    background-color: #BDC3C7;
+}</string>
+    </property>
+    <property name="currentIndex">
+     <number>0</number>
+    </property>
+    <widget class="QWidget" name="tab">
+     <attribute name="title">
+      <string>Acceuil</string>
+     </attribute>
+     <widget class="QGroupBox" name="groupBox_3">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>231</width>
+        <height>601</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QGroupBox {
+    border: 2px solid #9B59B6;
+    border-radius: 15px;
+    margin-top: 20px;
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: white;
+    font-weight: bold;
+    padding: 15px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top centre; 
+    padding: 10px 20px; 
+    border-radius: 15px; 
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: black; 
+    font-size: 20px; 
+    font-weight: bold;
+
+}QGroupBox {
+    border: 2px solid #9B59B6;
+    border-radius: 15px;
+    margin-top: 20px;
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: white;
+    font-weight: bold;
+    padding: 15px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top centre; 
+    padding: 10px 20px; 
+    border-radius: 15px; 
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: black; 
+    font-size: 20px; 
+    font-weight: bold;
+
+}QGroupBox {
+    border: 2px solid #9B59B6;
+    border-radius: 15px;
+    margin-top: 20px;
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: white;
+    font-weight: bold;
+    padding: 15px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top centre; 
+    padding: 10px 20px; 
+    border-radius: 15px; 
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: black; 
+    font-size: 20px; 
+    font-weight: bold;
+
+}</string>
+      </property>
+      <property name="title">
+       <string>Ajouter createur</string>
+      </property>
+      <widget class="QLabel" name="label_7">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>50</y>
+         <width>63</width>
+         <height>20</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:transparent;</string>
+       </property>
+       <property name="text">
+        <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:11pt; font-weight:700; color:#000000;&quot;&gt;Id&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_2">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>80</y>
+         <width>113</width>
+         <height>26</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: rgb(255, 255, 255);</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_3">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>140</y>
+         <width>113</width>
+         <height>26</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: rgb(255, 255, 255);
+</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_12">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>110</y>
+         <width>63</width>
+         <height>20</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:transparent;</string>
+       </property>
+       <property name="text">
+        <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:11pt; font-weight:700;&quot;&gt;Nom&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_13">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>180</y>
+         <width>71</width>
+         <height>20</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:transparent;</string>
+       </property>
+       <property name="text">
+        <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:11pt; font-weight:700;&quot;&gt;Prenom&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_14">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>260</y>
+         <width>71</width>
+         <height>20</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:transparent;</string>
+       </property>
+       <property name="text">
+        <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:11pt; font-weight:700;&quot;&gt;Email&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_4">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>220</y>
+         <width>113</width>
+         <height>26</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: rgb(255, 255, 255);
+</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_5">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>290</y>
+         <width>113</width>
+         <height>26</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: rgb(255, 255, 255);
+</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_15">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>320</y>
+         <width>91</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:transparent;</string>
+       </property>
+       <property name="text">
+        <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:11pt; font-weight:700;&quot;&gt;Pseudo&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_6">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>360</y>
+         <width>113</width>
+         <height>26</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: rgb(255, 255, 255);
+</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_16">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>390</y>
+         <width>151</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:transparent;</string>
+       </property>
+       <property name="text">
+        <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:11pt; font-weight:700;&quot;&gt;Platforme utilisée&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_7">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>430</y>
+         <width>113</width>
+         <height>26</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: rgb(255, 255, 255);
+</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_17">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>460</y>
+         <width>151</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:transparent;</string>
+       </property>
+       <property name="text">
+        <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:11pt; font-weight:700;&quot;&gt;Telephone&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_8">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>500</y>
+         <width>113</width>
+         <height>26</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: rgb(255, 255, 255);
+</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_9">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>560</y>
+         <width>113</width>
+         <height>26</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: rgb(255, 255, 255);
+</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_18">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>520</y>
+         <width>151</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:transparent;</string>
+       </property>
+       <property name="text">
+        <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:11pt; font-weight:700;&quot;&gt;Spécialité&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+       </property>
+      </widget>
+      <widget class="QToolButton" name="toolButton_11">
+       <property name="geometry">
+        <rect>
+         <x>150</x>
+         <y>530</y>
+         <width>71</width>
+         <height>51</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QToolButton { border: none; border-radius: 20px; color: white; padding: 1px; background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #9B59B6, stop:1 #BDC3C7); } QToolButton:hover { background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #BDC3C7, stop:1 #F8C8DC);}</string>
+       </property>
+       <property name="text">
+        <string>Ajouter</string>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QLineEdit" name="lineEdit">
+      <property name="geometry">
+       <rect>
+        <x>250</x>
+        <y>20</y>
+        <width>131</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: rgb(255, 255, 255);</string>
+      </property>
+     </widget>
+     <widget class="QToolButton" name="toolButton_7">
+      <property name="geometry">
+       <rect>
+        <x>480</x>
+        <y>10</y>
+        <width>111</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QToolButton { border: none; border-radius: 20px; color: white; padding: 1px; background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #9B59B6, stop:1 #BDC3C7); } QToolButton:hover { background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #BDC3C7, stop:1 #F8C8DC);}</string>
+      </property>
+      <property name="text">
+       <string>Afficher</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_3">
+      <property name="geometry">
+       <rect>
+        <x>650</x>
+        <y>20</y>
+        <width>81</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:11pt; font-weight:700;&quot;&gt;Trier par&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+     </widget>
+     <widget class="QWidget" name="widget" native="true">
+      <property name="geometry">
+       <rect>
+        <x>240</x>
+        <y>80</y>
+        <width>871</width>
+        <height>301</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: rgb(248, 200, 220);</string>
+      </property>
+      <widget class="QTableWidget" name="tableWidget">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>20</y>
+         <width>851</width>
+         <height>261</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: rgb(255, 255, 255);</string>
+       </property>
+       <row>
+        <property name="text">
+         <string>Iwen</string>
+        </property>
+       </row>
+       <row>
+        <property name="text">
+         <string>Abir</string>
+        </property>
+       </row>
+       <row>
+        <property name="text">
+         <string>Rayen</string>
+        </property>
+       </row>
+       <row>
+        <property name="text">
+         <string>Chahd</string>
+        </property>
+       </row>
+       <row>
+        <property name="text">
+         <string>Abdelamek</string>
+        </property>
+       </row>
+       <row>
+        <property name="text">
+         <string>Rima</string>
+        </property>
+       </row>
+       <column>
+        <property name="text">
+         <string>Id</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Pseudo</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Specialité</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Email</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Phone</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>platforme</string>
+        </property>
+       </column>
+       <item row="0" column="0">
+        <property name="text">
+         <string>12345678</string>
+        </property>
+       </item>
+       <item row="0" column="1">
+        <property name="text">
+         <string/>
+        </property>
+       </item>
+       <item row="0" column="2">
+        <property name="text">
+         <string/>
+        </property>
+       </item>
+       <item row="0" column="3">
+        <property name="text">
+         <string/>
+        </property>
+       </item>
+       <item row="0" column="4">
+        <property name="text">
+         <string/>
+        </property>
+       </item>
+       <item row="1" column="0">
+        <property name="text">
+         <string>14785963</string>
+        </property>
+       </item>
+       <item row="1" column="1">
+        <property name="text">
+         <string/>
+        </property>
+       </item>
+       <item row="1" column="2">
+        <property name="text">
+         <string/>
+        </property>
+       </item>
+       <item row="2" column="0">
+        <property name="text">
+         <string>12547896</string>
+        </property>
+       </item>
+       <item row="2" column="1">
+        <property name="text">
+         <string/>
+        </property>
+       </item>
+       <item row="2" column="2">
+        <property name="text">
+         <string/>
+        </property>
+       </item>
+       <item row="2" column="3">
+        <property name="text">
+         <string/>
+        </property>
+       </item>
+       <item row="3" column="0">
+        <property name="text">
+         <string>14679979</string>
+        </property>
+       </item>
+       <item row="3" column="1">
+        <property name="text">
+         <string/>
+        </property>
+       </item>
+       <item row="3" column="2">
+        <property name="text">
+         <string/>
+        </property>
+       </item>
+       <item row="4" column="0">
+        <property name="text">
+         <string>12346979</string>
+        </property>
+       </item>
+       <item row="4" column="2">
+        <property name="text">
+         <string/>
+        </property>
+       </item>
+       <item row="5" column="0">
+        <property name="text">
+         <string>13587768</string>
+        </property>
+       </item>
+       <item row="5" column="1">
+        <property name="text">
+         <string/>
+        </property>
+       </item>
+       <item row="5" column="2">
+        <property name="text">
+         <string/>
+        </property>
+       </item>
+      </widget>
+     </widget>
+     <widget class="QToolButton" name="toolButton_8">
+      <property name="geometry">
+       <rect>
+        <x>880</x>
+        <y>390</y>
+        <width>131</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QToolButton { border: none; border-radius: 20px; color: white; padding: 1px; background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #9B59B6, stop:1 #BDC3C7); } QToolButton:hover { background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #BDC3C7, stop:1 #F8C8DC);}</string>
+      </property>
+      <property name="text">
+       <string>Exportation pdf</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="comboBox_2">
+      <property name="geometry">
+       <rect>
+        <x>750</x>
+        <y>20</y>
+        <width>76</width>
+        <height>26</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QComboBox {
+    background-color: white;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    padding: 4px;
+    font-size: 13px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: white;
+    selection-background-color: #F97316; /* orange */
+    selection-color: white;
+}</string>
+      </property>
+      <item>
+       <property name="text">
+        <string>Id</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Nom</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Prenom</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Email</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Telephone</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QToolButton" name="toolButton_12">
+      <property name="geometry">
+       <rect>
+        <x>1140</x>
+        <y>150</y>
+        <width>51</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QToolButton {
+    border: none;
+    border-radius: 20px;
+    color: white;
+    padding: 5px;
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #F8C8DC,
+                                stop:1 #BDC3C7);
+    font-weight: bold;
+}
+
+QToolButton:hover {
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #BDC3C7,
+                                stop:1 #F8C8DC);
+    color: black;
+}
+hwka l code</string>
+      </property>
+      <property name="text">
+       <string>...</string>
+      </property>
+      <property name="icon">
+       <iconset theme="QIcon::ThemeIcon::MailMessageNew"/>
+      </property>
+     </widget>
+     <widget class="QToolButton" name="toolButton_14">
+      <property name="geometry">
+       <rect>
+        <x>1140</x>
+        <y>260</y>
+        <width>61</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QToolButton {
+    border: none;
+    border-radius: 20px;
+    color: white;
+    padding: 5px;
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #F8C8DC,
+                                stop:1 #BDC3C7);
+    font-weight: bold;
+}
+
+QToolButton:hover {
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #BDC3C7,
+                                stop:1 #F8C8DC);
+    color: black;
+}
+hwka l code</string>
+      </property>
+      <property name="text">
+       <string>...</string>
+      </property>
+      <property name="icon">
+       <iconset theme="QIcon::ThemeIcon::EditDelete"/>
+      </property>
+     </widget>
+     <widget class="QToolButton" name="toolButton_15">
+      <property name="geometry">
+       <rect>
+        <x>400</x>
+        <y>10</y>
+        <width>51</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QToolButton {
+    border: none;
+    border-radius: 20px;
+    color: white;
+    padding: 5px;
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #F8C8DC,
+                                stop:1 #BDC3C7);
+    font-weight: bold;
+}
+
+QToolButton:hover {
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #BDC3C7,
+                                stop:1 #F8C8DC);
+    color: black;
+}
+hwka l code</string>
+      </property>
+      <property name="text">
+       <string>...</string>
+      </property>
+      <property name="icon">
+       <iconset theme="QIcon::ThemeIcon::EditFind"/>
+      </property>
+     </widget>
+     <widget class="QToolButton" name="toolButton_13">
+      <property name="geometry">
+       <rect>
+        <x>600</x>
+        <y>390</y>
+        <width>111</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QToolButton { border: none; border-radius: 20px; color: white; padding: 1px; background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #9B59B6, stop:1 #BDC3C7); } QToolButton:hover { background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #BDC3C7, stop:1 #F8C8DC);}</string>
+      </property>
+      <property name="text">
+       <string>Modifier</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="tab_2">
+     <attribute name="title">
+      <string>Fonctionnalites</string>
+     </attribute>
+     <widget class="QGroupBox" name="groupBox_2">
+      <property name="geometry">
+       <rect>
+        <x>60</x>
+        <y>100</y>
+        <width>511</width>
+        <height>431</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QGroupBox {
+    border: 2px solid #9B59B6;
+    border-radius: 15px;
+    margin-top: 20px;
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: white;
+    font-weight: bold;
+    padding: 15px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top centre; 
+    padding: 10px 20px; 
+    border-radius: 15px; 
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: black; 
+    font-size: 20px; 
+    font-weight: bold;
+
+}QGroupBox {
+    border: 2px solid #9B59B6;
+    border-radius: 15px;
+    margin-top: 20px;
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: white;
+    font-weight: bold;
+    padding: 15px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top centre; 
+    padding: 10px 20px; 
+    border-radius: 15px; 
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: black; 
+    font-size: 20px; 
+    font-weight: bold;
+
+}QGroupBox {
+    border: 2px solid #9B59B6;
+    border-radius: 15px;
+    margin-top: 20px;
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: white;
+    font-weight: bold;
+    padding: 15px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top centre; 
+    padding: 10px 20px; 
+    border-radius: 15px; 
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #9B59B6,
+                                stop:1 #BDC3C7);
+    color: black; 
+    font-size: 20px; 
+    font-weight: bold;
+
+}</string>
+      </property>
+      <property name="title">
+       <string>Statestiques des createurs selon les abonnees</string>
+      </property>
+      <widget class="QLabel" name="label_4">
+       <property name="geometry">
+        <rect>
+         <x>30</x>
+         <y>60</y>
+         <width>461</width>
+         <height>341</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="pixmap">
+        <pixmap>../../../Downloads/ChatGPT Image Oct 3, 2025, 10_23_37 AM.png</pixmap>
+       </property>
+       <property name="scaledContents">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>780</x>
+        <y>290</y>
+        <width>201</width>
+        <height>91</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLabel {
+    border: 2px solid #F8C8DC;
+    border-radius: 15px;
+    background: qlineargradient(spread:pad,
+                                x1:0, y1:0,
+                                x2:1, y2:0,
+                                stop:0 #F8C8DC,
+                                stop:1 #BDC3C7);
+    color: black; 
+    font-weight: bold;
+    padding: 10px;
+    font-size: 16px;
+}</string>
+      </property>
+      <property name="text">
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:12pt; color:#ffffff;&quot;&gt;Autre Metiers=&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1462</width>
+     <height>26</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
